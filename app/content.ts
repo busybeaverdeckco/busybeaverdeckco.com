@@ -1,6 +1,6 @@
 export const PHONE = "(425) 381-7244";
 export const PHONE_HREF = "tel:+14253817244";
-export const EMAIL = "busybeaverdeckco@gmail.com";
+export const EMAIL = "josh@busybeaverdeckco.com";
 
 export type City = {
   name: string;

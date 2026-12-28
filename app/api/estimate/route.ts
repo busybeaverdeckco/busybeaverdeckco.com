@@ -74,7 +74,7 @@ export async function POST(req: Request) {
       source: process.env.SES_FROM!,
       to: data.email,
       cc,
-      replyTo: cc,
+      replyTo: EMAIL,
       subject,
       body: { html, text },
       inlineImages: [
